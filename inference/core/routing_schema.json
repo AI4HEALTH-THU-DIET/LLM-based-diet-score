@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "properties": {
+    "selected_experts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "cancer",
+          "circulatory",
+          "endocrine",
+          "digestive",
+          "musculo",
+          "nervous",
+          "mental",
+          "respiratory",
+          "genito",
+          "blood",
+          "skin",
+          "ear",
+          "eye"
+        ]
+      },
+      "minItems": 1,
+      "maxItems": 13,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "selected_experts"
+  ],
+  "additionalProperties": false
+}

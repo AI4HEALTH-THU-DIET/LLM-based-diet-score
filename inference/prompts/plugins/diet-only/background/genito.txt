@@ -1,0 +1,3 @@
+For genito-system scoring, repeated sodium, animal-protein, calcium, oxalate-related, and acid-load context may be especially relevant to kidney_stone; hydration-related and immune-supportive evidence should be used conservatively for uti and only when reported; chronic inflammatory and metabolic patterns may be more relevant to bph; and long-term renal, vascular, metabolic, and sodium-related burden may be more relevant to renal_failure. Contributions should not be duplicated across mechanisms.
+
+For female participants, return "NA" for bph.

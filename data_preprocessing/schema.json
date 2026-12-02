@@ -1,0 +1,1295 @@
+{
+  "diet_fields": [
+    {
+      "name": "Types of spread used on bread/crackers",
+      "field_id": "20087",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Type of sliced bread eaten",
+      "field_id": "20091",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Type of baguette eaten",
+      "field_id": "20092",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Type of large bap eaten",
+      "field_id": "20093",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Type of bread roll eaten",
+      "field_id": "20094",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Size of white wine glass drunk",
+      "field_id": "20095",
+      "category": "alcoholic"
+    },
+    {
+      "name": "Size of red wine glass drunk",
+      "field_id": "20096",
+      "category": "alcoholic"
+    },
+    {
+      "name": "Size of rose wine glass drunk",
+      "field_id": "20097",
+      "category": "alcoholic"
+    },
+    {
+      "name": "Thickness of butter/margarine spread on sliced bread",
+      "field_id": "20098",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Thickness of butter/margarine spread on baguettes",
+      "field_id": "20099",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Thickness of butter/margarine spread on large baps",
+      "field_id": "20100",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Thickness of butter/margarine spread on bread rolls",
+      "field_id": "20101",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Thickness of butter/margarine spread on crackers/crispbreads",
+      "field_id": "20102",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Thickness of butter/margarine spread on oatcakes",
+      "field_id": "20103",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Thickness of butter/margarine spread on other bread",
+      "field_id": "20104",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Liquid used to make porridge",
+      "field_id": "20105",
+      "category": "cereal"
+    },
+    {
+      "name": "Drinking water intake",
+      "field_id": "100150",
+      "category": "beverages"
+    },
+    {
+      "name": "Low calorie drink intake",
+      "field_id": "100160",
+      "category": "beverages"
+    },
+    {
+      "name": "Fizzy drink intake",
+      "field_id": "100170",
+      "category": "beverages"
+    },
+    {
+      "name": "Squash intake",
+      "field_id": "100180",
+      "category": "beverages"
+    },
+    {
+      "name": "Orange juice intake",
+      "field_id": "100190",
+      "category": "beverages"
+    },
+    {
+      "name": "Grapefruit juice intake",
+      "field_id": "100200",
+      "category": "beverages"
+    },
+    {
+      "name": "Pure fruit/vegetable juice intake",
+      "field_id": "100210",
+      "category": "beverages"
+    },
+    {
+      "name": "Fruit smoothie intake",
+      "field_id": "100220",
+      "category": "beverages"
+    },
+    {
+      "name": "Dairy smoothie intake",
+      "field_id": "100230",
+      "category": "beverages"
+    },
+    {
+      "name": "Instant coffee intake",
+      "field_id": "100250",
+      "category": "beverages"
+    },
+    {
+      "name": "Filtered coffee intake",
+      "field_id": "100270",
+      "category": "beverages"
+    },
+    {
+      "name": "Added milk to filtered coffee",
+      "field_id": "100280",
+      "category": "beverages"
+    },
+    {
+      "name": "Cappuccino intake",
+      "field_id": "100290",
+      "category": "beverages"
+    },
+    {
+      "name": "Latte intake",
+      "field_id": "100300",
+      "category": "beverages"
+    },
+    {
+      "name": "Espresso intake",
+      "field_id": "100310",
+      "category": "beverages"
+    },
+    {
+      "name": "Added milk to espresso",
+      "field_id": "100320",
+      "category": "beverages"
+    },
+    {
+      "name": "Other coffee type",
+      "field_id": "100330",
+      "category": "beverages"
+    },
+    {
+      "name": "Added milk to other coffee type",
+      "field_id": "100350",
+      "category": "beverages"
+    },
+    {
+      "name": "Decaffeinated coffee",
+      "field_id": "100360",
+      "category": "beverages"
+    },
+    {
+      "name": "Intake of sugar added to coffee",
+      "field_id": "100370",
+      "category": "beverages"
+    },
+    {
+      "name": "Intake of artificial sweetener added to coffee",
+      "field_id": "100380",
+      "category": "beverages"
+    },
+    {
+      "name": "Standard tea intake",
+      "field_id": "100400",
+      "category": "beverages"
+    },
+    {
+      "name": "Rooibos tea intake",
+      "field_id": "100410",
+      "category": "beverages"
+    },
+    {
+      "name": "Green tea intake",
+      "field_id": "100420",
+      "category": "beverages"
+    },
+    {
+      "name": "Herbal tea intake",
+      "field_id": "100430",
+      "category": "beverages"
+    },
+    {
+      "name": "Other tea intake",
+      "field_id": "100440",
+      "category": "beverages"
+    },
+    {
+      "name": "Decaffeinated tea",
+      "field_id": "100470",
+      "category": "beverages"
+    },
+    {
+      "name": "Intake of sugar added to tea",
+      "field_id": "100490",
+      "category": "beverages"
+    },
+    {
+      "name": "Intake of artificial sweetener added to tea",
+      "field_id": "100500",
+      "category": "beverages"
+    },
+    {
+      "name": "Milk intake",
+      "field_id": "100520",
+      "category": "beverages"
+    },
+    {
+      "name": "Flavoured milk intake",
+      "field_id": "100530",
+      "category": "beverages"
+    },
+    {
+      "name": "Low calorie hot chocolate intake",
+      "field_id": "100540",
+      "category": "beverages"
+    },
+    {
+      "name": "Hot chocolate intake",
+      "field_id": "100550",
+      "category": "beverages"
+    },
+    {
+      "name": "Other drink intake",
+      "field_id": "100560",
+      "category": "beverages"
+    },
+    {
+      "name": "Alcohol consumed",
+      "field_id": "100580",
+      "category": "alcoholic"
+    },
+    {
+      "name": "Red wine intake",
+      "field_id": "100590",
+      "category": "alcoholic"
+    },
+    {
+      "name": "Rose wine intake",
+      "field_id": "100630",
+      "category": "alcoholic"
+    },
+    {
+      "name": "White wine intake",
+      "field_id": "100670",
+      "category": "alcoholic"
+    },
+    {
+      "name": "Beer/cider intake",
+      "field_id": "100710",
+      "category": "alcoholic"
+    },
+    {
+      "name": "Fortified wine intake",
+      "field_id": "100720",
+      "category": "alcoholic"
+    },
+    {
+      "name": "Spirits intake",
+      "field_id": "100730",
+      "category": "alcoholic"
+    },
+    {
+      "name": "Other alcohol intake",
+      "field_id": "100740",
+      "category": "alcoholic"
+    },
+    {
+      "name": "Porridge intake",
+      "field_id": "100770",
+      "category": "cereal"
+    },
+    {
+      "name": "Muesli intake",
+      "field_id": "100800",
+      "category": "cereal"
+    },
+    {
+      "name": "Oat crunch intake",
+      "field_id": "100810",
+      "category": "cereal"
+    },
+    {
+      "name": "Sweetened cereal intake",
+      "field_id": "100820",
+      "category": "cereal"
+    },
+    {
+      "name": "Plain cereal intake",
+      "field_id": "100830",
+      "category": "cereal"
+    },
+    {
+      "name": "Bran cereal intake",
+      "field_id": "100840",
+      "category": "cereal"
+    },
+    {
+      "name": "Whole-wheat cereal intake",
+      "field_id": "100850",
+      "category": "cereal"
+    },
+    {
+      "name": "Other cereal intake",
+      "field_id": "100860",
+      "category": "cereal"
+    },
+    {
+      "name": "Intake of sugar added to cereal",
+      "field_id": "100900",
+      "category": "cereal"
+    },
+    {
+      "name": "Intake of artificial sweetener added to cereal",
+      "field_id": "100910",
+      "category": "cereal"
+    },
+    {
+      "name": "Type milk consumed",
+      "field_id": "100920",
+      "category": "milk products"
+    },
+    {
+      "name": "Sliced bread intake",
+      "field_id": "100950",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Baguette intake",
+      "field_id": "101020",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Bap intake",
+      "field_id": "101090",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Bread roll intake",
+      "field_id": "101160",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Naan bread intake",
+      "field_id": "101230",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Garlic bread intake",
+      "field_id": "101240",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Crispbread intake",
+      "field_id": "101250",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Oatcakes intake",
+      "field_id": "101260",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Other bread intake",
+      "field_id": "101270",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Number of bread slices with butter/margarine",
+      "field_id": "101310",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Number of baguettes with butter/margarine",
+      "field_id": "101350",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Number of baps with butter/margarine",
+      "field_id": "101390",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Number of bread rolls with butter/margarine",
+      "field_id": "101430",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Number of crackers/crispbreads with butter/margarine",
+      "field_id": "101470",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Number of other bread types with butter/margarine",
+      "field_id": "101550",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "White pasta intake",
+      "field_id": "102710",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Wholemeal pasta intake",
+      "field_id": "102720",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "White rice intake",
+      "field_id": "102730",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Brown rice intake",
+      "field_id": "102740",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Sushi intake",
+      "field_id": "102750",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Snackpot intake",
+      "field_id": "102760",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Couscous intake",
+      "field_id": "102770",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Other grain intake",
+      "field_id": "102780",
+      "category": "Processed Staple Foods"
+    },
+    {
+      "name": "Low fat hard cheese intake",
+      "field_id": "102810",
+      "category": "milk products"
+    },
+    {
+      "name": "Hard cheese intake",
+      "field_id": "102820",
+      "category": "milk products"
+    },
+    {
+      "name": "Soft cheese intake",
+      "field_id": "102830",
+      "category": "milk products"
+    },
+    {
+      "name": "Blue cheese intake",
+      "field_id": "102840",
+      "category": "milk products"
+    },
+    {
+      "name": "Low fat cheese spread intake",
+      "field_id": "102850",
+      "category": "milk products"
+    },
+    {
+      "name": "Cheese spread intake",
+      "field_id": "102860",
+      "category": "milk products"
+    },
+    {
+      "name": "Cottage cheese intake",
+      "field_id": "102870",
+      "category": "milk products"
+    },
+    {
+      "name": "Feta intake",
+      "field_id": "102880",
+      "category": "egg "
+    },
+    {
+      "name": "Mozzarella intake",
+      "field_id": "102890",
+      "category": "milk products"
+    },
+    {
+      "name": "Goat's cheese intake",
+      "field_id": "102900",
+      "category": "milk products"
+    },
+    {
+      "name": "Other cheese intake",
+      "field_id": "102910",
+      "category": "milk products"
+    },
+    {
+      "name": "Whole egg intake",
+      "field_id": "102940",
+      "category": "egg "
+    },
+    {
+      "name": "Omelette intake",
+      "field_id": "102950",
+      "category": "egg "
+    },
+    {
+      "name": "Eggs in sandwiches intake",
+      "field_id": "102960",
+      "category": "egg "
+    },
+    {
+      "name": "Scotch egg intake",
+      "field_id": "102970",
+      "category": "egg "
+    },
+    {
+      "name": "Vitamin and/or mineral supplement use",
+      "field_id": "20084",
+      "category": "Supplementary reagents"
+    },
+    {
+      "name": "Types of spreads/sauces consumed",
+      "field_id": "20088",
+      "category": "sauce"
+    },
+    {
+      "name": "Type of meals eaten",
+      "field_id": "20089",
+      "category": "Ungrouped"
+    },
+    {
+      "name": "Type of fat/oil used in cooking",
+      "field_id": "20090",
+      "category": "sauce"
+    },
+    {
+      "name": "Type of yogurt eaten",
+      "field_id": "20106",
+      "category": "milk products"
+    },
+    {
+      "name": "Ingredients in canned soup",
+      "field_id": "20108",
+      "category": "soup"
+    },
+    {
+      "name": "Ingredients in homemade soup",
+      "field_id": "20109",
+      "category": "soup"
+    },
+    {
+      "name": "Double crust pastry intake",
+      "field_id": "101970",
+      "category": "dessert"
+    },
+    {
+      "name": "Single crust pastry intake",
+      "field_id": "101980",
+      "category": "dessert"
+    },
+    {
+      "name": "Crumble intake",
+      "field_id": "101990",
+      "category": "dessert"
+    },
+    {
+      "name": "Pizza intake",
+      "field_id": "102000",
+      "category": "snacks"
+    },
+    {
+      "name": "Pancake intake",
+      "field_id": "102010",
+      "category": "snacks"
+    },
+    {
+      "name": "Scotch pancake intake",
+      "field_id": "102020",
+      "category": "snacks"
+    },
+    {
+      "name": "Yorkshire pudding intake",
+      "field_id": "102030",
+      "category": "dessert"
+    },
+    {
+      "name": "Indian snacks intake",
+      "field_id": "102040",
+      "category": "ready-to-eat meal"
+    },
+    {
+      "name": "Croissant intake",
+      "field_id": "102050",
+      "category": "snacks"
+    },
+    {
+      "name": "Danish pastry intake",
+      "field_id": "102060",
+      "category": "dessert"
+    },
+    {
+      "name": "Scone intake",
+      "field_id": "102070",
+      "category": "snacks"
+    },
+    {
+      "name": "Yogurt intake",
+      "field_id": "102090",
+      "category": "milk products"
+    },
+    {
+      "name": "Ice-cream intake",
+      "field_id": "102120",
+      "category": "dessert"
+    },
+    {
+      "name": "Milk-based pudding intake",
+      "field_id": "102140",
+      "category": "dessert"
+    },
+    {
+      "name": "Other milk-based pudding intake",
+      "field_id": "102150",
+      "category": "dessert"
+    },
+    {
+      "name": "Soya dessert intake",
+      "field_id": "102170",
+      "category": "dessert"
+    },
+    {
+      "name": "Fruitcake intake",
+      "field_id": "102180",
+      "category": "dessert"
+    },
+    {
+      "name": "Cake intake",
+      "field_id": "102190",
+      "category": "dessert"
+    },
+    {
+      "name": "Doughnut intake",
+      "field_id": "102200",
+      "category": "dessert"
+    },
+    {
+      "name": "Sponge pudding intake",
+      "field_id": "102210",
+      "category": "dessert"
+    },
+    {
+      "name": "Cheesecake intake",
+      "field_id": "102220",
+      "category": "dessert"
+    },
+    {
+      "name": "Other dessert intake",
+      "field_id": "102230",
+      "category": "dessert"
+    },
+    {
+      "name": "Chocolate bar intake",
+      "field_id": "102260",
+      "category": "chocolate"
+    },
+    {
+      "name": "White chocolate intake",
+      "field_id": "102270",
+      "category": "chocolate"
+    },
+    {
+      "name": "Milk chocolate intake",
+      "field_id": "102280",
+      "category": "chocolate"
+    },
+    {
+      "name": "Dark chocolate intake",
+      "field_id": "102290",
+      "category": "chocolate"
+    },
+    {
+      "name": "Chocolate-covered raisin intake",
+      "field_id": "102300",
+      "category": "chocolate"
+    },
+    {
+      "name": "Chocolate sweet intake",
+      "field_id": "102310",
+      "category": "chocolate"
+    },
+    {
+      "name": "Diet sweets intake",
+      "field_id": "102320",
+      "category": "dessert"
+    },
+    {
+      "name": "Sweets intake",
+      "field_id": "102330",
+      "category": "dessert"
+    },
+    {
+      "name": "Chocolate-covered biscuits intake",
+      "field_id": "102340",
+      "category": "snacks"
+    },
+    {
+      "name": "Chocolate biscuits intake",
+      "field_id": "102350",
+      "category": "snacks"
+    },
+    {
+      "name": "Sweet biscuits intake",
+      "field_id": "102360",
+      "category": "snacks"
+    },
+    {
+      "name": "Cereal bar intake",
+      "field_id": "102370",
+      "category": "nut"
+    },
+    {
+      "name": "Other sweets intake",
+      "field_id": "102380",
+      "category": "dessert"
+    },
+    {
+      "name": "Salted peanuts intake",
+      "field_id": "102410",
+      "category": "nut"
+    },
+    {
+      "name": "Unsalted peanuts intake",
+      "field_id": "102420",
+      "category": "nut"
+    },
+    {
+      "name": "Salted nuts intake",
+      "field_id": "102430",
+      "category": "nut"
+    },
+    {
+      "name": "Unsalted nuts intake",
+      "field_id": "102440",
+      "category": "nut"
+    },
+    {
+      "name": "Seeds intake",
+      "field_id": "102450",
+      "category": "nut"
+    },
+    {
+      "name": "Crisp intake",
+      "field_id": "102460",
+      "category": "snacks"
+    },
+    {
+      "name": "Savoury biscuits intake",
+      "field_id": "102470",
+      "category": "snacks"
+    },
+    {
+      "name": "Cheesy biscuits intake",
+      "field_id": "102480",
+      "category": "snacks"
+    },
+    {
+      "name": "Olives intake",
+      "field_id": "102490",
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Other savoury snack intake",
+      "field_id": "102500",
+      "category": "ready-to-eat meal"
+    },
+    {
+      "name": "Powdered/instant soup intake",
+      "field_id": "102530",
+      "category": "ready-to-eat meal"
+    },
+    {
+      "name": "Canned soup intake",
+      "field_id": "102540",
+      "category": "ready-to-eat meal"
+    },
+    {
+      "name": "Homemade soup intake",
+      "field_id": "102620",
+      "category": "ready-to-eat meal"
+    },
+    {
+      "name": "Sausage intake",
+      "field_id": "103010",
+      "category": "red meat"
+    },
+    {
+      "name": "Beef intake",
+      "field_id": "103020",
+      "category": "red meat"
+    },
+    {
+      "name": "Pork intake",
+      "field_id": "103030",
+      "category": "red meat"
+    },
+    {
+      "name": "Lamb intake",
+      "field_id": "103040",
+      "category": "red meat"
+    },
+    {
+      "name": "Crumbed or deep-fried poultry intake",
+      "field_id": "103050",
+      "category": "white meat"
+    },
+    {
+      "name": "Poultry intake",
+      "field_id": "103060",
+      "category": "white meat"
+    },
+    {
+      "name": "Bacon intake",
+      "field_id": "103070",
+      "category": "red meat"
+    },
+    {
+      "name": "Ham intake",
+      "field_id": "103080",
+      "category": "red meat"
+    },
+    {
+      "name": "Liver intake",
+      "field_id": "103090",
+      "category": "red meat"
+    },
+    {
+      "name": "Other meat intake",
+      "field_id": "103100",
+      "category": "fish"
+    },
+    {
+      "name": "Tinned tuna intake",
+      "field_id": "103150",
+      "category": "fish"
+    },
+    {
+      "name": "Oily fish intake",
+      "field_id": "103160",
+      "category": "fish"
+    },
+    {
+      "name": "Breaded fish intake",
+      "field_id": "103170",
+      "category": "fish"
+    },
+    {
+      "name": "Battered fish intake",
+      "field_id": "103180",
+      "category": "fish"
+    },
+    {
+      "name": "White fish intake",
+      "field_id": "103190",
+      "category": "fish"
+    },
+    {
+      "name": "Prawns intake",
+      "field_id": "103200",
+      "category": "seafood"
+    },
+    {
+      "name": "Lobster/crab intake",
+      "field_id": "103210",
+      "category": "seafood"
+    },
+    {
+      "name": "Shellfish intake",
+      "field_id": "103220",
+      "category": "seafood"
+    },
+    {
+      "name": "Other fish intake",
+      "field_id": "103230",
+      "category": "fish"
+    },
+    {
+      "name": "Vegetarian sausages/burgers intake",
+      "field_id": "103260",
+      "category": "bean"
+    },
+    {
+      "name": "Tofu intake",
+      "field_id": "103270",
+      "category": "bean"
+    },
+    {
+      "name": "Quorn intake",
+      "field_id": "103280",
+      "category": "bean"
+    },
+    {
+      "name": "Other vegetarian alternative intake",
+      "field_id": "103290",
+      "category": "bean"
+    },
+    {
+      "name": "No fat for cooking",
+      "field_id": "103980",
+      "category": "sauce"
+    },
+    {
+      "name": "Added salt to food",
+      "field_id": "104660",
+      "category": "sauce"
+    },
+    {
+      "name": "Vitamin supplement user",
+      "field_id": "104670",
+      "category": "Ungrouped"
+    },
+    {
+      "name": "Baked bean intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Pulses intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Fried potatoes intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Boiled/baked potatoes intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Butter/margarine added to potatoes",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Mashed potato intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Mixed vegetable intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Vegetable pieces intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Coleslaw intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Side salad intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Avocado intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Broad bean intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Green bean intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Beetroot intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Broccoli intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Butternut squash intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Cabbage/kale intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Carrot intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Cauliflower intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Celery intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Courgette intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Cucumber intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Garlic intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Leek intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Lettuce intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Mushroom intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Onion intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Parsnip intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Pea intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Sweet pepper intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Spinach intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Sprouts intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Sweetcorn intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Sweet potato intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Fresh tomato intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Tinned tomato intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Turnip/swede intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Watercress intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Other vegetables intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Stewed fruit intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Prune intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Dried fruit intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Mixed fruit intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Apple intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Banana intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Berry intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Cherry intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Grapefruit intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Mango intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Melon intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Orange intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Satsuma intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Peach/nectarine intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Pear intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Pineapple intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Plum intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    },
+    {
+      "name": "Other fruit intake",
+      "field_id": null,
+      "category": "fruit and vegetables"
+    }
+  ],
+  "basic_category_maps": {
+    "Sex": {
+      "1": "Male",
+      "0": "Female"
+    },
+    "Ethnic background": {
+      "1001": "British",
+      "1003": "Any other white background",
+      "4001": "Caribbean",
+      "1002": "Irish",
+      "-3": "Unknown",
+      "4002": "African",
+      "3004": "Any other Asian background",
+      "3001": "Indian",
+      "2004": "Any other mixed background",
+      "3002": "Pakistani",
+      "2003": "White and Asian",
+      "6": "Other ethnic group",
+      "3003": "Bangladeshi",
+      "5": "Chinese",
+      "2001": "White and Black Caribbean",
+      "1": "White",
+      "2002": "White and Black African",
+      "-1": "Unknown",
+      "3": "Asian or Asian British",
+      "4003": "Any other Black background",
+      "2": "Mixed"
+    },
+    "Qualifications": {
+      "5": "NVQ or HND or HNC or equivalent",
+      "3": "O levels/GCSEs or equivalent",
+      "-7": "None of the above",
+      "1": "College or University degree",
+      "4": "CSEs or equivalent",
+      "2": "A levels/AS levels or equivalent",
+      "6": "Other professional qualifications",
+      "-3": "Prefer not to answer"
+    },
+    "Smoking status": {
+      "0": "Never",
+      "1": "Previous",
+      "2": "Current",
+      "-3": "Unknown"
+    }
+  },
+  "basic_order": [
+    "Sex",
+    "Age",
+    "Ethnic background",
+    "Qualifications",
+    "Townsend deprivation index at recruitment",
+    "Body mass index (BMI)",
+    "Sleep duration",
+    "Smoking status",
+    "Summed MET minutes per week for all activity"
+  ],
+  "family_order": [
+    "Illnesses of father",
+    "Illnesses of mother"
+  ],
+  "basic_special_value_maps": {
+    "Sleep duration": {
+      "-1": "Do not know",
+      "-3": "Prefer not to answer"
+    }
+  }
+}

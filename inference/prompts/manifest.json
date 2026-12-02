@@ -1,0 +1,164 @@
+{
+  "experts": [
+    {
+      "system": "cancer",
+      "prompt_file": "expert_templates/cancer.txt",
+      "output_fields": [
+        "colorectal_ca",
+        "breast_ca",
+        "prostate_ca",
+        "lung_ca",
+        "pancreatic_ca",
+        "gastric_ca",
+        "liver_ca",
+        "bladder_ca",
+        "cancer"
+      ]
+    },
+    {
+      "system": "circulatory",
+      "prompt_file": "expert_templates/circulatory.txt",
+      "output_fields": [
+        "hypertension",
+        "cad",
+        "arrhythmias",
+        "heart_failure",
+        "stroke",
+        "peripheral_artery_disease",
+        "tia",
+        "circulatory"
+      ]
+    },
+    {
+      "system": "endocrine",
+      "prompt_file": "expert_templates/endocrine.txt",
+      "output_fields": [
+        "t2dm",
+        "obesity",
+        "dyslipidemia",
+        "nafld",
+        "gout",
+        "abnormal_thyroid",
+        "endocrine"
+      ]
+    },
+    {
+      "system": "digestive",
+      "prompt_file": "expert_templates/digestive.txt",
+      "output_fields": [
+        "ibd",
+        "gerd",
+        "pancreatitis",
+        "gallstones",
+        "gastritis_peptic_ulcer",
+        "cirrhosis",
+        "liver_diseases",
+        "digestive"
+      ]
+    },
+    {
+      "system": "musculo",
+      "prompt_file": "expert_templates/musculo.txt",
+      "output_fields": [
+        "ra",
+        "oa",
+        "back_pain",
+        "osteoporosis",
+        "musculo"
+      ]
+    },
+    {
+      "system": "nervous",
+      "prompt_file": "expert_templates/nervous.txt",
+      "output_fields": [
+        "dementia",
+        "parkinsons",
+        "epilepsy",
+        "migraine",
+        "nervous"
+      ]
+    },
+    {
+      "system": "mental",
+      "prompt_file": "expert_templates/mental.txt",
+      "output_fields": [
+        "major_depress",
+        "anxiety",
+        "alcohol_abuse",
+        "bipolar",
+        "schizo_spectrum",
+        "mental"
+      ]
+    },
+    {
+      "system": "respiratory",
+      "prompt_file": "expert_templates/respiratory.txt",
+      "output_fields": [
+        "copd",
+        "asthma",
+        "osa",
+        "influenza_pneu",
+        "respiratory"
+      ]
+    },
+    {
+      "system": "genito",
+      "prompt_file": "expert_templates/genito.txt",
+      "output_fields": [
+        "kidney_stone",
+        "uti",
+        "bph",
+        "renal_failure",
+        "genito"
+      ]
+    },
+    {
+      "system": "blood",
+      "prompt_file": "expert_templates/blood.txt",
+      "output_fields": [
+        "iron_def_anemia",
+        "aplastic_anemia",
+        "prim_immunodef",
+        "leukemia",
+        "blood"
+      ]
+    },
+    {
+      "system": "skin",
+      "prompt_file": "expert_templates/skin.txt",
+      "output_fields": [
+        "psoriasis",
+        "infections",
+        "eczema",
+        "skin"
+      ]
+    },
+    {
+      "system": "ear",
+      "prompt_file": "expert_templates/ear.txt",
+      "output_fields": [
+        "sensorineural_hearing_loss",
+        "menieres_disease",
+        "Chronic_otitis_media",
+        "ear"
+      ],
+      "evaluation_field_map": {
+        "Chronic_otitis_media": "chronic_otitis_media"
+      }
+    },
+    {
+      "system": "eye",
+      "prompt_file": "expert_templates/eye.txt",
+      "output_fields": [
+        "Cataract",
+        "Glaucoma",
+        "macular_degeneration",
+        "eye"
+      ],
+      "evaluation_field_map": {
+        "Cataract": "cataract",
+        "Glaucoma": "glaucoma"
+      }
+    }
+  ]
+}

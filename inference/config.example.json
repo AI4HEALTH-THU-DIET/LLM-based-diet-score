@@ -1,0 +1,18 @@
+{
+  "input": "../data/sample_cases_en.csv",
+  "base_url": "http://localhost:8000/v1",
+  "model": "llama3-70b",
+  "output_dir": "results",
+  "run_name": "sample_five_en__overall_only_aggregation",
+  "workers": 128,
+  "temperature": 0,
+  "seed": 42,
+  "top_p": 1,
+  "max_tokens": 4096,
+  "reasoning_effort": null,
+  "timeout": 300,
+  "retries": 5,
+  "limit": null,
+  "mode": "all-information",
+  "prompt_language": "auto"
+}

@@ -1,0 +1,1 @@
+消化系统评分应区分以下相关性：cirrhosis 和 liver_diseases 的慢性肝脏饮食负担；gallstones 的胆道及脂肪相关饮食背景；gastritis_peptic_ulcer 和 gerd 的上消化道刺激及进餐模式；ibd 的肠道炎症及屏障相关饮食模式；pancreatitis 的胰腺饮食负担。这些是相关性先验，并非诊断。同一暴露不应跨机制重复计算。

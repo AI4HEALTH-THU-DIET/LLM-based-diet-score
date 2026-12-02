@@ -1,0 +1,6 @@
+n_eid,n_31,n_21022,n_21000,n_6138,n_189,Body mass index (BMI),n_1160,n_20116,Summed MET minutes per week for all activity,Illnesses of father,Illnesses of mother
+1,0,64,1001,-7,-3.34844,29.9579,7,1,5173.0,Unknown,Parkinson's disease
+2,1,46,1003,3,5.75107,24.4748,6,2,nan,High blood pressure,Unknown
+3,1,64,1001,1,-1.22202,27.0484,7,1,4796.0,Unknown,Unknown
+4,0,69,1001,6,2.88603,29.1655,6,1,5799.0,Prostate cancer,Unknown
+5,0,66,1001,-7,-2.99146,27.6262,6,1,4719.0,Unknown,Alzheimer's disease/dementia

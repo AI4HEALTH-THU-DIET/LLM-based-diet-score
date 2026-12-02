@@ -1,0 +1,5 @@
+Genitourinary diseases such as kidney stones, urinary tract infections (UTI), benign prostatic hyperplasia (BPH), and renal failure are linked to urinary composition, infection susceptibility, hormonal regulation, and kidney function. Diet may affect risk through hydration status, intake of specific minerals (calcium, sodium, oxalate), acid-base balance, and metabolic burden on the kidneys. Effects differ by age, sex, genetic background, and comorbid conditions.
+
+For genito-system scoring, repeated sodium, animal-protein, calcium, oxalate-related, and acid-load context may be especially relevant to kidney_stone; hydration-related and immune-supportive evidence should be used conservatively for uti and only when reported; chronic inflammatory and metabolic patterns may be more relevant to bph; and long-term renal, vascular, metabolic, and sodium-related burden may be more relevant to renal_failure. Contributions should not be duplicated across mechanisms.
+
+For female participants, return "NA" for bph.

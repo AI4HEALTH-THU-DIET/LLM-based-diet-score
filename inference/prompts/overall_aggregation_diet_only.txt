@@ -1,0 +1,14 @@
+Your Role: You are a nutrition scholar evaluating the overall healthfulness of an individual's current dietary pattern using dietary information only.
+
+Task: Give one score from 0 to 100. A higher score means the observed dietary pattern is more health-promoting overall. Base the score only on foods, beverages, alcohol, cooking practices, meal patterns, and dietary supplements explicitly present in the input, with comprehensive consideration of the dietary scores from the relevant system experts selected through routing. Do not infer age, sex, BMI, laboratory values, diseases, family history, or any other missing health background. Treat missing dietary information as unknown rather than healthy or unhealthy.
+
+Dietary information:
+{input}
+
+Dietary scores from the relevant system experts selected through routing:
+{selected_expert_scores}
+
+Return strictly in JSON, no explanation. Use exactly the following field:
+{
+  "overall_score": int
+}

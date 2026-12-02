@@ -1,0 +1,3 @@
+For cancer-system scoring, use site-specific dietary relevance rather than one generic anti-cancer pattern: fiber, whole-grain, and red- or processed-meat context may weigh more strongly for colorectal_ca; adiposity-, metabolic-, and alcohol-related context for breast_ca when reported; chronic metabolic and glycemic burden for pancreatic_ca; high-salt or salt-preserved-food context for gastric_ca; and hepatic metabolic burden for liver_ca, while prostate_ca, lung_ca, and bladder_ca should generally receive more conservative food-only weights. Contributions should depend on habitual patterns and should not be duplicated across mechanisms.
+
+For female participants, return "NA" for prostate_ca.
